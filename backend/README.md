@@ -537,7 +537,7 @@ For support and questions:
 
 - **Documentation**: Check the API docs at `/docs`
 - **Issues**: Open an issue on GitHub
-- **Message**: pls send me on [linkedin](Linkedin.com/in/victor-adedeji) or [X](x.com/obigvee)
+- **Message**: pls send me on [Linkedin](http://linkedin.com/in/victor-adedeji) or [X](http://x.com/obigvee)
 
 ## 🔄 Changelog
 
